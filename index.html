@@ -47,7 +47,7 @@
 
         /* Ajuste profesional para la imagen del logo */
         .logo-img {
-            height: 42px;
+            height: 78px;
             width: auto;
             object-fit: contain;
             display: block;
@@ -231,6 +231,44 @@
             opacity: 0.25;
             pointer-events: none;
             transform: rotate(10deg);
+        }
+
+        .tree-explanation {
+            text-align: center;
+            max-width: 840px;
+            margin: 0 auto 48px;
+            padding: 42px 32px;
+            border-top: 1px solid #E2E9DE;
+            background: rgba(233, 240, 230, 0.35);
+            border-radius: 36px;
+        }
+        .tree-explanation__logo {
+            height: 120px;
+            width: auto;
+            margin: 0 auto 22px;
+            object-fit: contain;
+            display: block;
+            border-radius: 18px;
+            box-shadow: 0 14px 30px rgba(46, 70, 49, 0.12);
+        }
+        .tree-explanation__icon {
+            font-size: 2.4rem;
+            color: #5B8C6F;
+            margin-bottom: 14px;
+            display: inline-block;
+        }
+        .tree-explanation__title {
+            font-size: 1.9rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+            color: #1C3A28;
+        }
+        .tree-explanation__text {
+            color: #475F4B;
+            font-size: 1.08rem;
+            line-height: 1.75;
+            max-width: 720px;
+            margin: 0 auto;
         }
 
         /* sección características */
@@ -484,10 +522,10 @@
         </div>
 
         <!-- Parte 2: Por qué la forma de un árbol -->
-        <div style="text-align: center; max-width: 800px; margin: 0 auto 48px; padding-top: 40px; border-top: 1px solid #E2E9DE;">
-            <i class="fas fa-leaf" style="font-size: 2.2rem; color: #5B8C6F; margin-bottom: 16px; display: inline-block;"></i>
-            <h3 style="font-size: 1.8rem; font-weight: 600; margin-bottom: 16px; color: #1C3A28">¿Por qué la forma de un Árbol?</h3>
-            <p style="color: #475F4B; font-size: 1.1rem; line-height: 1.6;">
+        <div class="tree-explanation">
+            <img src="WhatsApp Image 2026-06-14 at 8.56.56 AM.jpeg" alt="Logo Arboleda" class="tree-explanation__logo">
+            <h3 class="tree-explanation__title">¿Por qué la forma de un Árbol?</h3>
+            <p class="tree-explanation__text">
                 La elección de la silueta del árbol no es solo estética, sino que representa el ciclo de vida de los proyectos que manejamos: <strong>Crecimiento Gradual</strong>, las <strong>Ramas como Servicios</strong>, <strong>Simplicidad</strong> y <strong>Vida</strong> que se representan como un árbol, algo natural y comprensible, tal como deben ser las aplicaciones para los usuarios locales.
             </p>
         </div>
